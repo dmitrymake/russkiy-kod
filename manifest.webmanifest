@@ -1,0 +1,13 @@
+{
+  "name": "Русский код",
+  "short_name": "Русский код",
+  "description": "Культурный код — из поколения в поколение.",
+  "lang": "ru",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F4EE",
+  "theme_color": "#F6F4EE",
+  "icons": [
+    { "src": "/brand/logo-mark-color.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
